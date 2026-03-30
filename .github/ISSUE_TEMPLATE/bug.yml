@@ -1,0 +1,53 @@
+name: "Bug"
+description: "Reporta un error o problema en aprendesql.dev"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por tomarte el tiempo de reportar un problema. Completa los campos para que podamos resolverlo lo antes posible.
+
+  - type: input
+    id: leccion
+    attributes:
+      label: "Lección / Página"
+      description: "¿En qué lección o página ocurre el problema?"
+      placeholder: "Ej: Lección 20 - Claves foráneas (claves-foraneas)"
+    validations:
+      required: true
+
+  - type: input
+    id: ejercicio
+    attributes:
+      label: "Ejercicio (si aplica)"
+      description: "¿En qué número de ejercicio ocurre?"
+      placeholder: "Ej: Ejercicio 5"
+    validations:
+      required: false
+
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: "Descripción del problema"
+      description: "Describe qué está pasando y qué esperabas que pasara."
+      placeholder: "Al ejecutar la consulta del ejercicio 5 me da un error diciendo que la tabla no existe..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: consulta
+    attributes:
+      label: "Consulta SQL utilizada"
+      description: "Si aplica, pega la consulta que estabas ejecutando."
+      render: sql
+    validations:
+      required: false
+
+  - type: input
+    id: navegador
+    attributes:
+      label: "Navegador"
+      description: "¿Qué navegador usas?"
+      placeholder: "Ej: Chrome 120, Firefox 121, Safari 17..."
+    validations:
+      required: false

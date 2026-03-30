@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Visitar aprendesql.dev"
+    url: https://aprendesql.dev
+    about: "Accede al curso gratuito de SQL"

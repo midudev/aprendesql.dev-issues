@@ -1,0 +1,25 @@
+name: "Sugerencia"
+description: "Propón una mejora o nueva funcionalidad"
+labels: ["sugerencia"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¡Nos encanta recibir sugerencias! Cuéntanos tu idea.
+
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: "Descripción de la sugerencia"
+      description: "Describe tu idea con el mayor detalle posible."
+      placeholder: "Estaría bien que los ejercicios tuvieran..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: contexto
+    attributes:
+      label: "Contexto adicional"
+      description: "¿Hay algo más que nos ayude a entender tu sugerencia?"
+    validations:
+      required: false
